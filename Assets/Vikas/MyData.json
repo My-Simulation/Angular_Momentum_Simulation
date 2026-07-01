@@ -1,0 +1,1374 @@
+﻿{
+  "Items": [
+    {
+    "index": 1,
+    "title": "title",
+    "english": "<b>Introduction </b> ",
+    "hindi": "इंटरैक्टिव घड़ी का खेल",
+    "marathi": "इंटरॅक्टिव घड्याळ खेळ",
+    "telugu": "ఇంటరాక్టివ్ క్లాక్ గేమ్",
+    "gujarati": "<b>પરિચય</b>"
+  },
+    {
+        "index": 2,
+        "title": "rotateTitle",
+        "english": "● <indent=2em>Air is all around us, even though we cannot see it. The envelope of air that surrounds the earth is known as <b>the atmosphere.</b></indent=2em><br>● <indent=2em>It is a <b>mixture of gases</b> like oxygen, nitrogen, carbon dioxide, and others.</b></indent=2em><br>● <indent=2em> It <b>takes up space</b> and has <b>weight.</b></indent=2em><br>● <indent=2em>Air <b>exerts pressure</b>, which is why it can move things like paper or leaves. Moving air is called <b>wind</b>, and it can be gentle or extremely strong.</indent=2em><br>● <indent=2em>Oxygen supports burning and is required by living organisms for respiration.</indent=2em><br>● <indent=2em>Air <b>can be compressed</b>, which means it can be squeezed into smaller spaces.</indent=2em>",
+        "hindi": "● <indent=2em>वायु हमारे चारों ओर है, भले ही हम इसे देख नहीं सकते। पृथ्वी को चारों ओर से घेरने वाली वायु की इस परत को वायुमंडल कहते हैं।</indent=2em><br>● <indent=2em>यह ऑक्सीजन, नाइट्रोजन, कार्बन डाइऑक्साइड और अन्य गैसों का मिश्रण है।</indent=2em><br>● <indent=2em>यह स्थान घेरती है और इसमें भार होता है।</indent=2em><br>● <indent=2em>वायु दाब डालती है, इसी कारण यह कागज या पत्तों जैसी चीजों को हिला सकती है। गतिशील वायु को पवन कहते हैं, और यह मंद या बहुत तेज हो सकती है।</indent=2em><br>● <indent=2em>ऑक्सीजन जलने में सहायक होती है और सजीवों को श्वसन के लिए इसकी आवश्यकता होती है।</indent=2em><br>● <indent=2em>वायु को संपीडित किया जा सकता है, जिसका अर्थ है कि इसे कम स्थान में संकुचित किया जा सकता है।</indent=2em>",
+        "marathi": "● <indent=2em>आपण हवा पाहू शकत नसतानाही ती आपल्या सभोवती सर्वत्र आहे. पृथ्वीभोवती असलेल्या हवेच्या आवरणाला वातावरण म्हणतात.</b></indent=2em><br>● <indent=2em>हवा ही ऑक्सीजन ,नायट्रोजन, कार्बन डायऑक्साइड इत्यादी वायूंचे मिश्रण आहे.</b></indent=2em><br>● <indent=2em>हवा जागा व्यापते व तिला वजन असते.</indent=2em><br>● <indent=2em>हवा दाब निर्माण करते, त्यामुळे कागद किंवा पाने यांसारख्या वस्तू हलू शकतात.</indent=2em><br>● <indent=2em>वाहणाऱ्या हवेला वारा म्हणतात. वारा सौम्य किंवा प्रचंड वेगवान असू शकतो.</indent=2em><br>● <indent=2em>ऑक्सीजन ज्वलनास मदत करतो व सजीवांच्या श्वसनासाठी आवश्यक असतो.</indent=2em><br>● <indent=2em>हवा संपीडित करून जागेत बसवता येते</indent=2em>",
+        "telugu": "దయచేసి మీ పరికరాన్ని తిప్పండి",
+        "gujarati": "● <indent=2em>હવા આપણી આસપાસ છે, ભલે આપણે તેને જોઈ શકતા નથી. પૃથ્વીની આસપાસના હવાના આવરણને <b>વાતાવરણ</b> કહે છે.</indent=2em><br>● <indent=2em>તે ઑક્સિજન, નાઇટ્રોજન, કાર્બન ડાયોક્સાઇડ અને અન્ય વાયુઓનું  <b>મિશ્રણ</b> છે.</indent=2em><br>● <indent=2em>તે <b>જગ્યા રોકે છે</b> અને વજન ધરાવે છે.</indent=2em><br>● <indent=2em><b>હવા દબાણ કરે છે</b>, જેના કારણે તે કાગળ અથવા પાંદડા જેવી વસ્તુઓને ખસેડી શકે છે. ગતિમાન હવાને <b>પવન</b> કહેવામાં આવે છે, અને તે મંદ અથવા અત્યંત ઝડપી હોઈ શકે છે.</indent=2em><br>● <indent=2em>ઑક્સિજન દહન (સળગવા) માં મદદ કરે છે અને સજીવોના શ્વસન માટે જરૂરી છે.</indent=2em><br>● <indent=2em>હવાને <b>સંકોચી શકાય છે (દબાવી શકાય છે)</b>, જેનો અર્થ છે કે તેને નાની જગ્યામાં ભરી શકાય છે.</indent=2em>"
+    },
+    {
+        "index": 3,
+        "title": "rotateMessage",
+        "english": "● <indent=2em>Air is all around us, even though we cannot see it. It takes up space and has weight.</indent><br>● <indent=2em>Air is a mixture of nitrogen, oxygen, carbon dioxide, water vapour and a few other gases. Some dust particles may also be present in it. </indent><br>● <indent=2em>Oxygen supports burning and is necessary for living organisms.</indent><br>● <indent=2em>The envelope of air that surrounds the earth is known as the atmosphere.</indent>",
+        "hindi": "● <indent=2em>हवा हमारे चारों ओर है, भले ही हम इसे देख नहीं सकते। यह स्थान घेरती है और इसमें भार (वजन) होता है।</indent><br>● <indent=2em>वायु नाइट्रोजन, ऑक्सीजन, कार्बन डाइऑक्साइड, जलवाष्प और कुछ अन्य गैसों का मिश्रण है। इसमें धूल के कण भी मौजूद हो सकते हैं।</indent><br>● <indent=2em>ऑक्सीजन जलने में सहायक होती है और जीवित प्राणियों के लिए आवश्यक है।</indent><br>● <indent=2em>पृथ्वी के चारों ओर मौजूद वायु की परत को वायुमंडल कहते हैं।</indent>",
+        "marathi": "● <indent=2em>हवा दिसत नसली तरी ती आपल्या सभोवती सर्वत्र आहे. ती जागा व्यापते व तिला वजन असते.</indent><br>● <indent=2em>हवा ही नायट्रोजन, ऑक्सीजन, कार्बन डायऑक्साइड, वाफ व इतर काही वायूंचे मिश्रण आहे. त्यात धुळीचे कण असतात.</indent><br>● <indent=2em>ऑक्सीजन ज्वलनास मदत करतो व सजीवांसाठी आवश्यक आहे.</indent><br>● <indent=2em>पृथ्वीभोवती असलेल्या हवेच्या आवरणाला वातावरण म्हणतात.</indent>",
+        "telugu": "ఈ కార్యాచరణ ల్యాండ్‌స్కేప్ మోడ్‌లో ఉత్తమంగా అనుభవించబడుతుంది.",
+        "gujarati": "● <indent=2em>હવા આપણી આસપાસ છે, ભલે આપણે તેને જોઈ શકતા નથી. તે જગ્યા રોકે છે અને તેને વજન હોય છે.</indent><br>● <indent=2em>હવા એ નાઇટ્રોજન, ઑક્સિજન, કાર્બન ડાયોક્સાઇડ, પાણીની વરાળ અને બીજા કેટલાક વાયુઓનું  મિશ્રણ છે. તેમાં ધૂળના રજકણો પણ હોઈ શકે છે.</indent><br>● <indent=2em>ઑક્સિજન દહનમાં (સળગવામાં) મદદ કરે છે અને સજીવો માટે જરૂરી છે.</indent><br>● <indent=2em>પૃથ્વીની આસપાસના હવાના આવરણને વાતાવરણ કહે છે.</indent>"
+    },
+    {
+        "index": 4,
+        "title": "loadingMessage",
+        "english": "What proves that air is all around us, even though we cannot see it?",
+        "hindi": "यद्यपि हम वायु को देख नहीं सकते, फिर भी यह कैसे सिद्ध होता है कि वायु हमारे चारों ओर है?",
+        "marathi": "आपण हवा पाहू शकत नसतानाही ती आपल्या सभोवती सर्वत्र आहे, हे कशावरून सिद्ध होते?",
+        "telugu": "గేమ్ లోడ్ అవుతోంది...",
+        "gujarati": "આપણે હવાને જોઈ શકતા નથી, છતાં તે આપણી આસપાસ છે તે શાના પરથી સાબિત થાય છે?"
+    },
+    {
+        "index": 5,
+        "title": "closeGameTitle",
+        "english": "Here, a metal has a coating of another metal. Do you wonder how a layer of one metal can be deposited on top of another?",
+        "hindi": "गेम बंद करें",
+        "marathi": "खेळ बंद करा",
+        "telugu": "గేమ్ మూసివేయండి",
+        "gujarati": "આ સ્થિર વિદ્યુતનું કામ છે! જ્યારે તમે ફુગ્ગાને તમારા વાળ સાથે ઘસો છો, ત્યારે તે વધારાનો વીજભાર મેળવે છે. આ વીજભાર ફુગ્ગાને દિવાલ તરફ આકર્ષે છે, બિલકુલ ચુંબકની જેમ. તેથી જ ફુગ્ગો ગુંદર વગર પણ દિવાલ પર ચોંટી જાય છે."
+    },
+  {
+    "index": 6,
+    "title": "resetGameTitle",
+    "english": "Click on the bottom left corner of your screen",
+    "hindi": "गेम रीसेट करें",
+    "marathi": "खेळ रीसेट करा",
+    "telugu": "గేమ్ రీసెట్ చేయండి",
+    "gujarati": "તમારી સ્ક્રીનની નીચેના ડાબા ખૂણા પર ક્લિક કરો."
+  },
+    {
+        "index": 7,
+        "title": "setClockTo",
+        "english": "In this simulation, we will experiment and find out the properties of air. To learn more, click on the options below at the bottom left corner of your screen.",
+        "hindi": "इस सिमुलेशन में, हम प्रयोग करेंगे और वायु के गुणों का पता लगाएंगे। अधिक जानने के लिए, अपनी स्क्रीन के नीचे बाईं ओर दिए गए विकल्पों पर क्लिक करें।",
+        "marathi": "या कल्पक चित्रणामध्ये आपण प्रयोग करून हवेचे गुणधर्म जाणून घेणार आहोत. अधिक माहिती मिळवण्यासाठी तुमच्या स्क्रीनच्या तळाशी असलेल्या डाव्या कोपऱ्यातील पर्यायांवर क्लिक करा.",
+        "telugu": "గడియారాన్ని దీనికి సెట్ చేయండి:",
+        "gujarati": "આ સિમ્યુલેશનમાં, આપણે પ્રયોગ કરીશું અને હવાના ગુણધમો વિશે જાણીશું. તેના વિશે વધુ જાણવા માટે, તમારી સ્ક્રીનની નીચેના ડાબા ખૂણામાં આપેલા વિકલ્પો પર ક્લિક કરો."
+    },
+  {
+    "index": 8,
+    "title": "howToPlayTitle",
+    "english": "Ball pen refill",
+    "hindi": "कैसे खेलें",
+    "marathi": "कसे खेळायचे",
+    "telugu": "ఎలా ఆడాలి",
+    "gujarati": "બોલપેનની રિફિલ"
+  },
+  {
+    "index": 9,
+    "title": "clockTitle",
+    "english": "Steel spoon",
+    "hindi": "इंटरैक्टिव घड़ी",
+    "marathi": "इंटरॅक्टिव घड्याळ",
+    "telugu": "ఇంటరాక్టివ్ క్లాక్",
+    "gujarati": "સ્ટીલની ચમચી"
+  },
+  {
+    "index": 10,
+    "title": "clockDescription",
+    "english": "Eraser",
+    "hindi": "समय निर्धारित करने के लिए सुइयों को घुमाएँ",
+    "marathi": "वेळ सेट करण्यासाठी काटे हलवा",
+    "telugu": "సమయాన్ని సెట్ చేయడానికి ముల్లులను కదిలించండి",
+    "gujarati": "રબર"
+  },
+  {
+    "index": 11,
+    "title": "checkButton",
+    "english": "Polythene sheet",
+    "hindi": "जाँचें",
+    "marathi": "तपासा",
+    "telugu": "తనిఖీ చేయండి",
+    "gujarati": "પ્લાસ્ટિકની શીટ"
+  },
+  {
+    "index": 12,
+    "title": "nextButton",
+    "english": "Bits of paper",
+    "hindi": "अगला",
+    "marathi": "पुढील",
+    "telugu": "తదుపరి",
+    "gujarati": "કાગળના ટુકડા"
+  },
+  {
+    "index": 13,
+    "title": "feedbackCorrect",
+    "english": "Experiment",
+    "hindi": "🎉 बहुत बढ़िया काम!",
+    "marathi": "🎉 उत्कृष्ट कार्य!",
+    "telugu": "🎉 అద్భుతమైన పని!",
+    "gujarati": "પ્રયોગ"
+  },
+  {
+    "index": 14,
+    "title": "feedbackIncorrect",
+    "english": "A thin plastic sheet. It is used to rub objects such as the refill to generate an electric charge through friction.",
+    "hindi": "❌ पूरी तरह सही नहीं। सुइयों को फिर से समायोजित करने का प्रयास करें!",
+    "marathi": "❌ पूर्णपणे बरोबर नाही. काटे पुन्हा समायोजित करण्याचा प्रयत्न करा!",
+    "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+    "gujarati": "એક પાતળી પ્લાસ્ટિકની શીટ. ઘર્ષણ દ્વારા વીજભાર ઉત્પન્ન કરવા માટે રિફિલ જેવી વસ્તુઓને ઘસવા માટે તેનો ઉપયોગ થાય છે."
+  },
+  {
+    "index": 15,
+    "title": "feedbackIncorrectAMPM",
+    "english": "A piece of warm, soft fabric. It is used to rub objects such as the balloons to generate an electric charge through friction.",
+    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+    "gujarati": "ગરમ અને નરમ કાપડનો ટુકડો. ઘર્ષણ દ્વારા વીજભાર ઉત્પન્ન કરવા માટે ફુગ્ગા જેવી વસ્તુઓને ઘસવા માટે તેનો ઉપયોગ થાય છે."
+  },
+  {
+    "index": 16,
+    "title": "timeOfDayMorning",
+    "english": "The inner part of a ballpoint pen.",
+    "hindi": "सुबह",
+    "marathi": "सकाळ",
+    "telugu": "ఉదయం",
+    "gujarati": "બોલપોઈન્ટ પેનનો અંદરનો ભાગ."
+  },
+  {
+    "index": 17,
+    "title": "timeOfDayAfternoon",
+    "english": "A rubber balloon filled with air.",
+    "hindi": "दोपहर",
+    "marathi": "दुपार",
+    "telugu": "మధ్యాహ్నం",
+    "gujarati": "હવાથી ભરેલો રબરનો ફુગ્ગો."
+  },
+  {
+    "index": 18,
+    "title": "timeOfDayEvening",
+    "english": "Small pieces of paper. These are used to check if an object is charged — if charged, the object will attract them.",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "કાગળના નાના ટુકડા. કોઈ વસ્તુ વીજભારિત છે કે નહીં તે તપાસવા માટે આનો ઉપયોગ થાય છે — જો વસ્તુ વીજભારિત હશે, તો તે તેને આકર્ષશે."
+  },
+  {
+    "index": 19,
+    "title": "timeOfDayNight",
+    "english": "A spoon made of metal.",
+    "hindi": "रात",
+    "marathi": "रात्र",
+    "telugu": "రాత్రి",
+    "gujarati": "ધાતુની બનેલી ચમચી."
+  },
+  {
+    "index": 20,
+    "title": "completeTitle",
+    "english": "An object made from rubber used to remove pencil marks",
+    "hindi": "✨आप एक टाइम निंजा हैं!✨",
+    "marathi": "✨तुम्ही एक टाइम निन्जा आहात!✨",
+    "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+    "gujarati": "પેન્સિલના નિશાન ભૂંસવા માટે વપરાતી રબરની બનેલી વસ્તુ."
+  },
+  {
+    "index": 21,
+    "title": "completeMessage",
+    "english": "Object",
+    "hindi": "आपने सफलतापूर्वक प्रश्नों को पूरा कर लिया है!",
+    "marathi": "तुम्ही यशस्वीरित्या प्रश्न पूर्ण केले आहेत!",
+    "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+    "gujarati": "વસ્તુ"
+  },
+  {
+    "index": 22,
+    "title": "statFirstTry",
+    "english": "Plastic refill",
+    "hindi": "पहली कोशिश में सही",
+    "marathi": "पहिल्या प्रयत्नात बरोबर",
+    "telugu": "మొదటి ప్రయత్నంలో సరి",
+    "gujarati": "પ્લાસ્ટિકની રિફિલ"
+  },
+  {
+    "index": 23,
+    "title": "A ray detected in the direction",
+    "english": "Practice",
+    "hindi": "सटीकता",
+    "marathi": "अचूकता",
+    "telugu": "ఖచ్చితత్వం",
+    "gujarati": "પ્રેક્ટિસ"
+  },
+    {
+        "index": 24,
+        "title": "playAgainTitle",
+        "english": "Let us perform an activity to see if air has weight. Click on the needle.",
+        "hindi": "आइए एक क्रियाकलाप करके देखें कि क्या वायु में भार होता है। सुई पर क्लिक करें।",
+        "marathi": "हवेला वजन असते का हे पाहण्यासाठी अजून एक कृती करू या. सुईवर क्लिक करा.",
+        "telugu": "మళ్లీ ఆడండి",
+        "gujarati": "ચાલો આપણે એ જોવા માટે એક પ્રવૃિત્ત કરીએ કે શું હવાને વજન હોય છે. સોય પર ક્લિક કરો."
+    },
+    {
+        "index": 25,
+        "title": "tutorialTitle",
+        "english": "Drag labels to appropriate places",
+        "hindi": "कैसे खेलें",
+        "marathi": "कसे खेळायचे",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "ડ્રોપ ડાઉન મેનૂમાંથી વસ્તુનો પ્રકાર પસંદ કરો."
+    },
+    {
+        "index": 26,
+        "title": "tutorialDescription",
+        "english": "Click on the bottle to tilt.",
+        "hindi": "बोतल को झुकाने के लिए उस पर क्लिक करें।",
+        "marathi": "बाटली तिरकी करण्यासाठी तिच्यावर क्लिक करा.",
+        "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+        "gujarati": "બોટલને ત્રાંસી કરવા માટે તેના પર ક્લિક કરો."
+    },
+    {
+        "index": 27,
+        "title": "tutorialStep1",
+        "english": "Let us perform an activity to see if air occupies space. Click on the bottle.",
+        "hindi": "आइए एक क्रियाकलाप करके देखें कि क्या वायु स्थान घेरती है। बोतल पर क्लिक करें।",
+        "marathi": "हवा जागा व्यापते का हे पाहण्यासाठी एक कृती करू या. बाटलीवर क्लिक करा.",
+        "telugu": "ప్రశ్నలో సమయం చూడండి.",
+        "gujarati": "ચાલો આપણે એ જોવા માટે એક પ્રવૃિત્ત કરીએ કે શું હવા જગ્યા રોકે છે. બોટલ પર ક્લિક કરો."
+    },
+    {
+        "index": 28,
+        "title": "tutorialStep2",
+        "english": "The balloons were balanced on the stick, but when one of the balloons was punctured, the balance shifted. The balloon inflated with air has more weight.<br>This activity shows that air has weight.",
+        "hindi": "गुब्बारे डंडी पर संतुलित थे, लेकिन जब उनमें से एक गुब्बारे को फोड़ा गया, तो संतुलन बिगड़ गया। हवा से भरे हुए गुब्बारे का भार अधिक होता है। यह क्रियाकलाप दर्शाता है कि वायु में भार होता है।",
+        "marathi": "फुगे काठीवर समतोल स्थितीत होते. परंतु एका फुग्याला सुईने टोचल्यावर तो फुटून समतोल बिघडला. हवेने भरलेला फुगा अधिक वजनदार असतो. या कृतीवरून हवेला वजन असते हे सिद्ध होते.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "ફુગ્ગાઓ લાકડી પર સંતુલિત હતા, પરંતુ જ્યારે એક ફુગ્ગાને ફોડવામાં આવ્યો, ત્યારે સંતુલન ખોરવાઈ ગયું (એક તરફ નમી ગયું). હવા ભરેલા ફુગ્ગાનું વજન વધારે હોય છે.<br>આ પ્રવૃિત્ત દશાવે છે કે હવાને વજન હોય છે."
+    },
+    {
+        "index": 29,
+        "title": "tutorialStep3",
+        "english": "When the bottle is tilted, air inside it escapes as bubbles, and the water fills up the bottle, indicating that air occupies space and is present even if it is not visible.",
+        "hindi": "जब बोतल को थोड़ा तिरछा किया जाता है, तो उसके अंदर की वायु बुलबुलों के रूप में बाहर निकलती है और पानी बोतल में भर जाता है। इससे यह पता चलता है कि वायु स्थान घेरती है और हमारे चारों ओर मौजूद है, भले ही वह दिखाई न दे।",
+        "marathi": "बाटली तिरकी केली असता तिच्यातील हवा बुडबुड्यांच्या रूपाने बाहेर पडते व त्या जागी पाणी भरते. यावरून हवा जागा व्यापते व ती दिसत नसली तरी अस्तित्वात आहे हे सिद्ध होते.",
+        "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+        "gujarati": "જ્યારે બોટલને ત્રાંસી કરવામાં આવે છે, ત્યારે અંદરની હવા પરપોટા સ્વરૂપે બહાર નીકળે છે અને પાણી બોટલમાં ભરાઈ જાય છે, જે દશાવે છે કે હવા જગ્યા રોકે છે અને તે દેખાતી ન હોવા છતાં હાજર હોય છે."
+    },
+  {
+    "index": 30,
+    "title": "tutorialStep4",
+    "english": "Click on the reset button",
+    "hindi": "जब आप तैयार हों तो जाँचें पर क्लिक करें।",
+    "marathi": "तुम्ही तयार झाल्यावर तपासा वर क्लिक करा.",
+    "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
+    "gujarati": "રીસેટ બટન પર ક્લિક કરો. "
+  },
+    {
+        "index": 31,
+        "title": "Ammeter",
+        "english": "Let us discuss",
+        "hindi": "आइए चर्चा करते हैं",
+        "marathi": "चर्चा करूया",
+        "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
+        "gujarati": "ચાલો આપણે ચચા કરીએ"
+    },
+    {
+        "index": 32,
+        "title": "confirmYes",
+        "english": "In the experiment, when the tilted bottle was submerged in water, bubbles formed. What does this show?",
+        "hindi": "क्रियाकलाप में, जब झुकी हुई बोतल को पानी में डुबोया गया, तो बुलबुले बने। यह क्या दर्शाता है?",
+        "marathi": "प्रयोगात, बाटली तिरकी करून पाण्यात बुडवली असता बुडबुडे दिसतात. यावरून काय समजते?",
+        "telugu": "అవును",
+        "gujarati": "પ્રયોગમાં, જ્યારે ત્રાંસી બોટલને પાણીમાં ડુબાડવામાં આવી, ત્યારે પરપોટા બન્યા. આ શું દશાવે છે?"
+    },
+    {
+        "index": 33,
+        "title": "Real and Erect ",
+        "english": "Air is present in the bottle and escapes when tilted.",
+        "hindi": "बोतल में वायु मौजूद है और झुकने पर बाहर निकलती है।",
+        "marathi": "बाटलीत हवा आहे व ती बाहेर पडते.",
+        "telugu": "కాదు",
+        "gujarati": "બોટલમાં હવા હાજર છે અને ત્રાંસી કરવાથી તે બહાર નીકળે છે."
+    },
+    {
+        "index": 34,
+        "title": "languageSelectTitle",
+        "english": "Water creates bubbles on its own.",
+        "hindi": "पानी अपने आप बुलबुले बनाता है।",
+        "marathi": "पाणी आपोआप बुडबुडे तयार करते.",
+        "telugu": "భాషను ఎంచుకోండి",
+        "gujarati": "પાણી પોતાની મેળે પરપોટા બનાવે છે."
+    },
+  {
+    "index": 35,
+    "title": "langPopupTitle",
+    "english": "When two similar objects are rubbed with the same material, they acquire similar types of charges. Such similarly charged objects repel each other.",
+    "hindi": "अपनी भाषा चुनें",
+    "marathi": "बाटली तिरकी केली असता तिच्यातील हवा बुडबुड्यांच्या रूपाने बाहेर पडते व त्या जागी पाणी भरते. यावरून हवा जागा व्यापते व ती दिसत नसली तरी अस्तित्वात आहे हे सिद्ध होते.",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "જ્યારે બે સમાન વસ્તુઓને એક જ પદાર્થ સાથે ઘસવામાં આવે છે, ત્યારે તે સમાન પ્રકારનો વીજભાર મેળવે છે. આવા સમાન વીજભાર ધરાવતા પદાર્થો એકબીજાને અપાકર્ષે છે."
+  },
+  {
+    "index": 36,
+    "title": "langPopupSubtitle",
+    "english": "Submit",
+    "hindi": "सबमिट",
+    "marathi": "सबमिट",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "સબમિટ"
+  },
+  {
+    "index": 37,
+    "title": "checkButton",
+    "english": "Click on the woollen cloth.", 
+    "hindi": "जाँचें",
+    "marathi": "तपासा",
+    "telugu": "తనిఖీ చేయండి",
+    "gujarati": "ઊનના કાપડ પર ક્લિક કરો."
+  },
+  {
+    "index": 38,
+    "title": "nextButton",
+    "english": "After rubbing with the same material, both balloons acquire like charges and move away from each other.",
+    "hindi": "अगला",
+    "marathi": "पुढील",
+    "telugu": "తదుపరి",
+    "gujarati": "એક જ પદાર્થ સાથે ઘસ્યા પછી, બંને ફુગ્ગા સમાન વીજભાર મેળવે છે અને એકબીજાથી દૂર જાય છે."
+  },
+    {
+        "index": 39,
+        "title": "feedbackCorrect",
+        "english": "Click Next to find out.",
+        "hindi": "आगे जानने के लिए नेक्स्ट पर क्लिक करें।",
+        "marathi": "पुढील या बटणावर क्लिक करा",
+        "telugu": "🎉 అద్భుతమైన పని!",
+        "gujarati": "જાણવા માટે 'આગલું' પર ક્લિક કરો."
+    },
+  {
+    "index": 40,
+    "title": "feedbackIncorrect",
+    "english": "Ok",
+    "hindi": "ओके",
+    "marathi": "ओके",
+    "telugu": "❌ పూర్తిగా సరిగ్గా లేదు. ముల్లులను మళ్లీ సర్దుబాటు చేయడానికి ప్రయత్నించండి!",
+    "gujarati": "બરાબર"
+  },
+  {
+    "index": 41,
+    "title": "feedbackIncorrectAMPM",
+    "english": "A charged ball pen refill repels a charged balloon.",
+    "hindi": "🤔 आपने समय तो सही सेट किया है, पर जाँचें कि यह {timeOfDay} है या नहीं!",
+    "marathi": "🤔 तुम्ही वेळ बरोबर लावली आहे, पण ती {timeOfDay} आहे का ते तपासा!",
+    "telugu": "🤔 మీరు సమయాన్ని సరిగ్గా సెట్ చేసారు, కానీ అది {timeOfDay} కాదా అని తనిఖీ చేయండి!",
+    "gujarati": "વીજભારિત રિફિલ વીજભારિત ફુગ્ગાને અપાકર્ષે છે."
+  },
+  {
+    "index": 42,
+    "title": "timeOfDayMorning",
+    "english": "True",
+    "hindi": "सही",
+    "marathi": "सकाळ",
+    "telugu": "ఉదయం",
+    "gujarati": "સાચું"
+  },
+  {
+    "index": 43,
+    "title": "timeOfDayAfternoon",
+    "english": "False",
+    "hindi": "ग़लत",
+    "marathi": "दुपार",
+    "telugu": "మధ్యాహ్నం",
+    "gujarati": "ખોટું"
+  },
+  {
+    "index": 44,
+    "title": "In front of the mirror",
+    "english": "The balloon and refill acquire opposite charges when they are rubbed with the woollen cloth. Due to these opposite charges. A charged refill attracts a charged balloon.",
+    "hindi": "शाम",
+    "marathi": "संध्याकाळ",
+    "telugu": "సాయంత్రం",
+    "gujarati": "જ્યારે ફુગ્ગા અને રિફિલને ઊનના કાપડ સાથે ઘસવામાં આવે છે ત્યારે તે વિરુદ્ધ (અસમાન) વીજભાર મેળવે છે. આ વિરુદ્ધ વીજભારને કારણે, વીજભારિત રિફિલ વીજભારિત ફુગ્ગાને આકર્ષે છે."
+  },
+    {
+        "index": 45,
+        "title": "timeOfDayNight",
+        "english": "The experiment is complete. Click on the bottom left corner of your screen for more.",
+        "hindi": "क्रियाकलाप पूरा हो गया है। अधिक जानकारी के लिए अपनी स्क्रीन के नीचे बाईं ओर के कोने पर क्लिक करें।",
+        "marathi": "प्रयोग पूर्ण झाला आहे. तुमच्या स्क्रीनच्या तळाशी असलेल्या डाव्या कोपऱ्यातील पर्यायांवर क्लिक करा.",
+        "telugu": "రాత్రి",
+        "gujarati": "પ્રયોગ પૂર્ણ થયો છે. વધુ માહિતી માટે તમારી સ્ક્રીનની નીચેના ડાબા ખૂણા પર ક્લિક કરો."
+    },
+    {
+        "index": 46,
+        "title": "completeTitle",
+        "english": "What does a balloon filled with air signify?",
+        "hindi": "हवा (वायु) से भरा हुआ गुब्बारा क्या दर्शाता है?",
+        "marathi": "हवेने भरलेला फुगा काय दर्शवितो?",
+        "telugu": "✨మీరు ఒక టైమ్ నింజా!✨",
+        "gujarati": "હવા ભરેલો ફુગ્ગો શું સૂચવે છે?"
+    },
+    {
+        "index": 47,
+        "title": "completeMessage",
+        "english": "Air is a mixture of gases",
+        "hindi": "वायु गैसों का एक मिश्रण है",
+        "marathi": "हवा वायूंचे मिश्रण आहे.",
+        "telugu": "మీరు ప్రశ్నలను విజయవంతంగా పూర్తి చేసారు!",
+        "gujarati": "હવા એ વાયુઓનું  મિશ્રણ છે."
+    },
+    {
+        "index": 48,
+        "title": "statFirstTry",
+        "english": "Air has a definite shape",
+        "hindi": "वायु का एक निश्चित आकार होता है",
+        "marathi": "हवेला ठराविक आकार असतो.",
+        "telugu": "మొదటి ప్రయత్నంలో సరి",
+        "gujarati": "હવાને ચોક્કસ આકાર હોય છે."
+    },
+    {
+        "index": 49,
+        "title": "statAccuracy",
+        "english": "Air is coloured",
+        "hindi": "वायु रंगीन होती है",
+        "marathi": "हवा रंगीत आहे.",
+        "telugu": "ఖచ్చితత్వం",
+        "gujarati": "હવા રંગીન છે."
+    },
+    {
+        "index": 50,
+        "title": "playAgainTitle",
+        "english": "Air occupies space",
+        "hindi": "वायु स्थान घेरती है",
+        "marathi": "हवा जागा व्यापते.",
+        "telugu": "మళ్లీ ఆడండి",
+        "gujarati": "હવા જગ્યા રોકે છે."
+    },
+    {
+        "index": 51,
+        "title": "Telescope",
+        "english": "Correct! Air occupies space and is present all around us.",
+        "hindi": "सही! वायु स्थान घेरती है और हमारे चारों ओर मौजूद है।",
+        "marathi": "बरोबर! हवा जागा व्यापते व ती आपल्या सभोवती सर्वत्र आहे.",
+        "telugu": "ఎలా ఆడాలి",
+        "gujarati": "સાચું! હવા જગ્યા રોકે છે અને આપણી આસપાસ બધે જ હાજર છે."
+    },
+    {
+        "index": 52,
+        "title": "shaving mirror",
+        "english": "Incorrect! Air occupies space and is present all around us.",
+        "hindi": "गलत! वायु स्थान घेरती है और हमारे चारों ओर मौजूद है।",
+        "marathi": "चूक आहे! हवा जागा व्यापते व ती आपल्या सभोवती सर्वत्र आहे.",
+        "telugu": "ఇంటరాక్టివ్ గడియారంతో సమయం చెప్పడం నేర్చుకోండి!",
+        "gujarati": "ખોટું! હવા જગ્યા રોકે છે અને આપણી આસપાસ બધે જ હાજર છે."
+    },
+    {
+        "index": 53,
+        "title": "tutorialStep1",
+        "english": "Which statement is incorrect about air?",
+        "hindi": "वायु (हवा) के बारे में कौन सा कथन गलत है?",
+        "marathi": "हवेबद्दल खालीलपैकी कोणते विधान चुकीचे आहे?",
+        "telugu": "ప్రశ్నలో సమయం చూడండి.",
+        "gujarati": "હવા વિશે કયું વિધાન ખોટું છે?"
+    },
+    {
+        "index": 54,
+        "title": "tutorialStep2",
+        "english": "It shows different colours",
+        "hindi": "यह अलग-अलग रंग दिखाती है",
+        "marathi": "हवा विविध रंगी असते.",
+        "telugu": "సరిపోల్చేందుకు గంట మరియు నిమిషాలు ముల్లులను లాగండి.",
+        "gujarati": "તે વિવિધ રંગો દશાવે છે."
+    },
+    {
+        "index": 55,
+        "title": "tutorialStep3",
+        "english": "It can be compressed",
+        "hindi": "इसे संपीड़ित (दबाया) किया जा सकता है",
+        "marathi": "हवेला संपीडित करता येते.",
+        "telugu": "రేపటి నుండి రాత్రికి దృశ్య మార్పును చూడండి!",
+        "gujarati": "તેને સંકોચી શકાય છે (દબાવી શકાય છે)."
+    },
+    {
+        "index": 56,
+        "title": "tutorialStep4",
+        "english": "It helps things burn",
+        "hindi": " यह वस्तुओं को जलने में मदद करती है",
+        "marathi": "हवा ज्वलनास मदत करते.",
+        "telugu": "మీరు సిద్ధంగా ఉన్నప్పుడు తనిఖీ చేయండి క్లిక్ చేయండి.",
+        "gujarati": "તે સળગવામાં મદદ કરે છે."
+    },
+  {
+    "index": 57,
+    "title": "closeConfirmMessage",
+    "english": "Let us explore",
+    "hindi": "क्या आप वाकई गेम बंद करना चाहते हैं? आपकी प्रगति खो जाएगी।",
+    "marathi": "तुम्हाला खात्री आहे की तुम्हाला गेम बंद करायचा आहे? तुमची प्रगती गमावली जाईल.",
+    "telugu": "మీరు నిజంగా గేమ్ మూసివేయాలనుకుంటున్నారా? మీ పురోగతి కోల్పోతారు.",
+    "gujarati": "ચાલો આપણે શોધીએ"
+  },
+    {
+        "index": 58,
+        "title": "confirmYes",
+        "english": "It has weight",
+        "hindi": "इसमें भार होता है",
+        "marathi": "हवेला वजन असते.",
+        "telugu": "అవును",
+        "gujarati": "તેને વજન હોય છે."
+    },
+    {
+        "index": 59,
+        "title": "Real and Erect",
+        "english": "Correct! Air is colourless and is present all around us. One can see through it. It is transparent.",
+        "hindi": "सही! वायु रंगहीन होती है और हमारे चारों ओर मौजूद है। हम इसके आर-पार देख सकते हैं। यह पारदर्शी होती है।",
+        "marathi": "बरोबर! हवा रंगहीन व पारदर्शक असते. आपण तिच्यातून पाहू शकतो.",
+        "telugu": "కాదు",
+        "gujarati": "સાચું! હવા રંગહીન છે અને આપણી આસપાસ બધે જ હાજર છે. આપણે તેની આરપાર જોઈ શકીએ છીએ. તે પારદર્શક છે."
+    },
+    {
+        "index": 60,
+        "title": "languageSelectTitle",
+        "english": "Incorrect! Air is colourless and is present all around us. One can see through it. It is transparent.",
+        "hindi": "गलत! वायु रंगहीन होती है और हमारे चारों ओर मौजूद है। हम इसके आर-पार देख सकते हैं। यह पारदर्शी होती है।",
+        "marathi": "चूक आहे! हवा रंगहीन व पारदर्शक असते. आपण तिच्यातून पाहू शकतो.",
+        "telugu": "భాషను ఎంచుకోండి",
+        "gujarati": "ખોટું! હવા રંગહીન છે અને આપણી આસપાસ બધે જ હાજર છે. આપણે તેની આરપાર જોઈ શકીએ છીએ. તે પારદર્શક છે."
+    },
+  {
+    "index": 61,
+    "title": "langPopupTitle",
+    "english": "That’s correct!",
+    "hindi": "यह सही है!",
+    "marathi": "अभिप्राय: बरोबर!",
+    "telugu": "మీ భాషను ఎంచుకోండి",
+    "gujarati": "તે સાચું છે!"
+  },
+  {
+    "index": 62,
+    "title": "langPopupSubtitle",
+    "english": "That’s incorrect!",
+    "hindi": "यह गलत है!",
+    "marathi": "चूक आहे!",
+    "telugu": "యాప్‌లో ఉపయోగించాలనుకుంటున్న భాషను ఎంచుకోండి.",
+    "gujarati": "તે ખોટું છે!"
+  },
+  {
+    "index": 63,
+    "title": "langPopupSubtitle",
+    "english": "The ship is made of waterproof material",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "જહાજ જળરોધક પદાર્થથી બનેલું છે."
+  },
+   {
+    "index": 64,
+    "title": "Focal Length",
+    "english": "Material",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સામગ્રી"
+  },
+   {
+    "index": 65,
+    "title": "Gujarati",
+    "english": "Object",
+    "hindi": "",
+    "marathi": "U]HZFTL",
+    "telugu": "",
+    "gujarati": "વસ્તુ"
+  },
+   {
+    "index": 66,
+    "title": "langPopupSubtitle",
+    "english": "Labels",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ્સ"
+  },
+    {
+    "index": 67,
+    "title": "langPopupSubtitle",
+    "english": "Quiz",
+    "hindi": "प्रश्नोत्तरी",
+    "marathi": "प्रश्नमंजुषा",
+    "telugu": "",
+    "gujarati": "પ્રશ્નોત્તરી"
+  },
+    {
+        "index": 68,
+        "title": "Activity",
+        "english": "Activity",
+        "hindi": "क्रियाकलाप",
+        "marathi": "उपक्रम",
+        "telugu": "પ્રવૃ િત્ત",
+        "gujarati": "પ્રવૃિત્ત"
+    },
+   {
+    "index": 69,
+    "title": "langPopupSubtitle",
+    "english": "Summary",
+    "hindi": "सारांश",
+    "marathi": "सारांश",
+    "telugu": "",
+    "gujarati": "સારાંશ"
+  },
+   {
+    "index": 70,
+    "title": "langPopupSubtitle",
+    "english": "Observation",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નિરીક્ષણ કોષ્ટક"
+  },
+    {
+    "index": 71,
+    "title": "langPopupSubtitle",
+    "english": "Question",
+    "hindi": "प्रश्न",
+    "marathi": "प्रश्न",
+    "telugu": "",
+    "gujarati": "પ્રશ્ન"
+  },
+   {
+    "index": 72,
+    "title": "langPopupSubtitle",
+    "english": "Continue",
+    "hindi": "जारी रखें",
+    "marathi": "सुरू ठेवा",
+    "telugu": "",
+    "gujarati": "ચાલુ રાખો"
+  },
+   {
+    "index": 73,
+    "title": "langPopupSubtitle",
+    "english": "Click on any label to zoom in and read about it.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કોઈપણ લેબલ પર ક્લિક કરીને ઝૂમ ઇન કરો અને તેના વિશે વાંચો."
+  },
+  {
+    "index": 74,
+    "title": "langPopupSubtitle",
+    "english": "Correct! The ship's shape increases the displaced water volume, making the buoyant force greater than its weight.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું ! જહાજનો આકાર વિસ્થાપિત પાણીના કદને વધારે છે, જે ઉત્પ્લાવક બળને તેના વજન કરતાં વધારે બનાવે છે."
+  },
+  {
+    "index": 75,
+   "title": "confirmYes",
+      "english": "Click on the bottom left corner of your screen for more",
+      "hindi": "अधिक जानकारी के लिए अपनी स्क्रीन के निचले बाएँ कोने पर क्लिक करें।",
+      "marathi": "अधिक माहितीसाठी आपल्या स्क्रीनच्या खालच्या डाव्या कोपऱ्यावर क्लिक करा.",
+      "telugu": "మరిన్ని వివరాల కోసం మీ స్క్రీన్ దిగువ ఎడమ మూలలో క్లిక్ చేయండి.",
+      "gujarati": "વધુ જાણવા માટે સ્ક્રીનની નીચેના ડાબા ખૂણે ક્લિક કરો."
+  },
+  {
+    "index": 76,
+    "title": "langPopupSubtitle",
+    "english": "Why is it easier to lift a bucket underwater than in the air?",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "શા માટે હવા કરતાંં પાણીની અંદર ડોલને ઊંચકવી સહેલી છે?"
+  },
+  {
+    "index": 77,
+    "title": "langPopupSubtitle",
+    "english": "Water absorbs some of the bucket’s weight",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણી ડોલમાંના અમુક વજનને શોષી લે છે."
+  },
+  {
+    "index": 78,
+    "title": "langPopupSubtitle",
+    "english": "The bucket becomes lighter when wet",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": " ડોલ જ્યારે ભીની હોય ત્યારે તે હલકી હોય છે."
+  },
+  {
+    "index": 79,
+    "title": "langPopupSubtitle",
+    "english": "The density of water is lower than air",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીની ઘનતા હવાની ઘનતા કરતાં ઓછી છે."
+  },
+  {
+    "index": 80,
+    "title": "langPopupSubtitle",
+    "english": "Water pressure pushes the bucket upward, making it feel lighter.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પાણીનું દબાણ ડોલને ઉપર ધકેલે છે, જેનાથી તે હલકી લાગશે."
+  },
+  {
+    "index": 81,
+    "title": "langPopupSubtitle",
+    "english": "Accuracy",
+    "hindi": "सटीकता",
+    "marathi": "अचूकता",
+    "telugu": "",
+    "gujarati": "ચોકસાઈ"
+  },
+  {
+    "index": 82,
+    "title": "langPopupSubtitle",
+    "english": "Incorrect",
+    "hindi": "गलत",
+    "marathi": "चूक",
+    "telugu": "",
+    "gujarati": "ખોટું"
+  },
+  {
+    "index": 83,
+    "title": "langPopupSubtitle",
+    "english": "Correct",
+    "hindi": "सही",
+    "marathi": "बरोबर",
+    "telugu": "",
+    "gujarati": "સાચું"
+  },
+  {
+    "index": 84,
+    "title": "langPopupSubtitle",
+    "english": "Correct! The buoyant force exerted by water reduces the effective weight of the bucket, making it easier to lift.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "સાચું! પાણી દ્વારા લગાવવામાં આવતું ઉત્પ્લાવક બળ ડોલ પર લાગતું અસરકારક બળ ઓછું કરે છે, જે તેને ઊંચકવામાં સરળ બનાવે છે."
+  },
+  {
+    "index": 85,
+    "title": "langPopupSubtitle",
+    "english": "Show Label",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "લેબલ બતાવો"
+  },
+  {
+    "index": 86,
+    "title": "langPopupSubtitle",
+    "english": "Woollen cloth",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊનનું કાપડ"
+  },
+  {
+    "index": 87,
+    "title": "infinity1",
+    "english": "Store Data",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "માહિતી સંગ્રહ"
+  },
+  {
+    "index": 88,
+    "title": "Click on the Store data button to record the observation",
+    "english": "Reset",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "રીસેટ"
+  },
+  {
+    "index": 89,
+    "title": "At C",
+    "english": "Move the slider to see how changes in voltage affect the current",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વોલ્ટેજમાં ફેરફાર કરતા તે વિદ્યુતપ્રવાહને કેવી રીતે અસર કરે છે. તે જોવા માટે સ્લાઈડરને ખસેડો."
+  },
+  {
+    "index": 90,
+    "title": "Between F And C",
+    "english": "Between F And C",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F અને C વચ્ચે"
+  },
+  {
+    "index": 91,
+    "title": "At F",
+    "english": "At F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "F પર"
+  },
+  {
+    "index": 92,
+    "title": "Between P And F",
+    "english": "Between P And F",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "P અને F વચ્ચે"
+  },
+  {
+    "index": 93,
+    "title": "langPopupSubtitle",
+    "english": "An image is the reproduction of an object formed by reflection (in mirrors).",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબ એ પરાવર્તન (અરીસામાં) દ્વારા રચાયેલી વસ્તુની પ્રતિકૃતિ છે."
+  },
+  {
+    "index": 94,
+    "title": "langPopupSubtitle",
+    "english": "The focal length is the distance between the pole (P) and the principal focus (F) of the mirror.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્ર લંબાઈ એ અરીસાના ધ્રુુવ (P) અને મુખ્ય કેન્દ્ર (F) વચ્ચેનું અંતર છે."
+  },
+  {
+    "index": 95,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Object",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વસ્તુની સ્થિતિ"
+  },
+  {
+    "index": 96,
+    "title": "langPopupSubtitle",
+    "english": "Between infinity and pole P of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત અને અરીસાના પોલ P વચ્ચે"
+  },
+  {
+    "index": 97,
+    "title": "langPopupSubtitle",
+    "english": "At Focus (F′)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F′) પર"
+  },
+  {
+    "index": 98,
+    "title": "langPopupSubtitle",
+    "english": "At Centre of Curvature (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C) પર"
+  },
+  {
+    "index": 100,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Centre (C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને કેન્દ્ર (C) વચ્ચે"
+  },
+  {
+    "index": 101,
+    "title": "langPopupSubtitle",
+    "english": "S.No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ક્રમ"
+  },
+  {
+    "index": 102,
+    "title": "langPopupSubtitle",
+    "english": "Between Focus (F) and Mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ (F) અને અરીસા વચ્ચે"
+  },
+  {
+    "index": 103,
+    "title": "langPopupSubtitle",
+    "english": "Position of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબની સ્થિતિ"
+  },
+  {
+    "index": 104,
+    "title": "langPopupSubtitle",
+    "english": "At focus F', Behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસ F′ પર, અરીસાની પાછળ"
+  },
+  {
+    "index": 105,
+    "title": "langPopupSubtitle",
+    "english": "Between pole P and F', of the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ P અને F′ વચ્ચે, અરીસાની"
+  },
+  {
+    "index": 106,
+    "title": "langPopupSubtitle",
+    "english": "Closer to Focus, behind the mirror",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ફોકસની નજીક, અરીસાની પાછળ"
+  },
+  {
+    "index": 107,
+    "title": "langPopupSubtitle",
+    "english": "Between Pole and Mirror, behind it",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પોલ અને અરીસા વચ્ચે, તેની પાછળ"
+  },
+  {
+    "index": 108,
+    "title": "langPopupSubtitle",
+    "english": "Nature of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનો પ્રકાર"
+  },
+  {
+    "index": 109,
+    "title": "langPopupSubtitle",
+    "english": "Virtual, Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "આભાસી, ઊભું"
+  },
+  {
+    "index": 110,
+    "title": "langPopupSubtitle",
+    "english": "Size of the Image",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્રતિબિંબનું કદ"
+  },
+  {
+    "index": 111,
+    "title": "langPopupSubtitle",
+    "english": "Highly diminished, Point size",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અત્યંત નાનું, બિંદુ કદ"
+  },
+  {
+    "index": 112,
+    "title": "langPopupSubtitle",
+    "english": "Diminished",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "નાનું"
+  },
+  {
+    "index": 113,
+    "title": "langPopupSubtitle",
+    "english": "Slightly larger",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "થોડું મોટું"
+  },
+  {
+    "index": 114,
+    "title": "langPopupSubtitle",
+    "english": "Orientation",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "દિશા"
+  },
+  {
+    "index": 115,
+    "title": "langPopupSubtitle",
+    "english": "Upright",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊભું"
+  },
+  {
+    "index": 116,
+    "title": "langPopupSubtitle",
+    "english": "S. No",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અ.નં"
+  },
+  {
+    "index": 117,
+    "title": "Centre of Curvature(C)",
+    "english": "Centre of Curvature(C)",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વક્રતા કેન્દ્ર (C)"
+  },
+  {
+    "index": 118,
+    "title": "Next",
+    "english": "Next",
+    "hindi": "नेक्स्ट",
+    "marathi": "पुढील",
+    "telugu": "",
+    "gujarati": "આગલું"
+  },
+    {
+        "index": 119,
+        "title": "select at F From the drop down menu",
+        "english": "Activity 2",
+        "hindi": "",
+        "marathi": "",
+        "telugu": "",
+        "gujarati": "પ્રવૃ િત્ત 2"
+    },
+    {
+        "index": 120,
+        "title": "Between Pole",
+        "english": "Activity 1",
+        "hindi": "क्रियाकलाप 1",
+        "marathi": "",
+        "telugu": "પ્રવૃિત્તિ 1",
+        "gujarati": "પ્રવૃ િત્ત 1"
+    },
+  {
+    "index": 121,
+    "title": "Play",
+    "english": "Play",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "પ્લે"
+  },
+  {
+    "index": 122,
+    "title": "Summary",
+    "english": "    Summary",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "    સારાંશ"
+  },
+  {
+    "index": 123,
+    "title": "select at F",
+    "english": "● <indent=2em>A <b>convex mirror</b> is a spherical mirror with its  <b>mouth.</b> It plays a key role in both <b>reflecting surface curved outward,</b>like the back of a spoon.</indent>\n● <indent=2em>It <b>causes divergence</b> of reflected rays, meaning they spread out after reflection.</indent>\n● <indent=2em>The reflected rays appear to come from a point behind the mirror, forming a virtual image.</indent>\n● <indent=2em>Images formed by a convex mirror are always <b>virtual, erect, and diminished,</b> no matter where the object is placed.</indent>\n● <indent=2em>Since the image is formed behind the mirror, it cannot be projected on a screen.</indent>\n● <indent=2em>The image moves closer to the focus as the object moves farther from the mirror.</indent>\n● <indent=2em>Ray diagrams are used to understand the behaviour of light rays and image formation.</indent>\n● <indent=2em>Convex mirrors have a <b>wider field of view</b> because they reflect light from a larger area. Due to this property, they are commonly used as <b>rear-view mirrors</b> in vehicles.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો એ ગોળીય અરીસો છે જેની પરાવર્તિત સપાટી ચમચીના પાછળના ભાગની જેમ બહારની તરફ વળેલી હોય છે.</indent>\n● <indent=2em>તે પરાવર્તિત કિરણોના અપસરણનું કારણ બને છે, એટલે કે તે પરાવર્તન પછી ફેલાય છે.</indent>\n● <indent=2em>પરાવર્તિત કિરણો અરીસાની પાછળના બિંદુથી આવતા દેખાય છે, જે એક આભાસી પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>બહિગોળ અરીસા વડે રચાયેલું પ્રતિબિંબ હંમેશા આભાસી, સીધું અને નાનું હોય છે, પછી ભલે તે વસ્તુ ક્યાં પણ મૂકવામાં આવે.</indent>\n● <indent=2em>પ્રતિબિંબ અરીસાની પાછળ બનતું હોવાથી, તેને પડદા પર પ્રક્ષેપિત કરી શકાતું નથી.</indent>\n● <indent=2em>જેમ જેમ વસ્તુ અરીસાથી દૂર જાય છે તેમ તેમ પ્રતિબિંબ કેન્દ્રની નજીક જાય છે.</indent>\n● <indent=2em>પ્રકાશના કિરણોની પ્રકૃતિ અને પ્રતિબિંબની રચનાને સમજવા માટે કિરણાકૃતિનો ઉપયોગ થાય છે.</indent>\n● <indent=2em>બહિગોળ અરીસાનો દૃશ્યક્ષેત્ર વિશાળ હોય છે કારણ કે તે મોટા વિસ્તારમાંથી પ્રકાશને પરાવર્તિત કરે છે. આ ગુણધર્મને કારણે, તે સામાન્ય રીતે વાહનોમાં પાછળના દૃશ્યક્ષેત્રના અરીસા તરીકે ઉપયોગમાં લેવાય છે.</indent>"
+  },
+  {
+    "index": 124,
+    "title": "Introduction content",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 125,
+    "title": "Summary Content",
+    "english": "● <indent=2em>Convex mirrors always form virtual, diminished, upright images</indent>\n● <indent=2em>Images appear behind the mirror</indent>\n● <indent=2em>These are used in vehicle mirrors, ATM security, and hallway surveillance</indent>\n● <indent=2em>Other applications include -shop security mirrors, street intersection mirrors, etc.</indent>",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "● <indent=2em>બહિગોળ અરીસો હંમેશા આભાસી, નાનું, સીધું પ્રતિબિંબ રચે છે.</indent>\n● <indent=2em>અરીસાની પાછળ પ્રતિબિંબ દેખાય છે.</indent>\n● <indent=2em>આનો ઉપયોગ વાહનના અરીસા, ATM સુરક્ષા અને હૉલવે સર્વેલન્સમાં થાય છે.</indent>\n● <indent=2em>અન્ય ઉપયોગોમાં દુકાનની સુરક્ષા માટેના અરીસાઓ, રસ્તા પર ટ્રાફિક માટેના અરીસાઓ વગેરેનો સમાવેશ થાય છે.</indent>"
+  },
+  {
+    "index": 126,
+    "title": "Real and Erect",
+    "english": "Real and Erect",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "વાસ્તવિક અને સીધુ"
+  },
+  {
+    "index": 127,
+    "title": "Inverted and Magnified",
+    "english": "Inverted and Magnified",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ઊલટું અને મોટું"
+  },
+  {
+    "index": 128,
+    "title": "At the focal point",
+    "english": "At the focal point",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કેન્દ્રબિંદુ પર"
+  },
+  {
+    "index": 129,
+    "title": "At infinity",
+    "english": "At infinity",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "અનંત સમયે"
+  },
+  {
+    "index": 130,
+    "title": "",
+    "english": "",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "ટેલિસ્કોપ"
+  },
+  {
+    "index": 131,
+    "title": "Introduction",
+    "english": "Introduction",
+    "hindi": "परिचय",
+    "marathi": "परिचय",
+    "telugu": "",
+    "gujarati": "પરિચય"
+  },
+  {
+    "index": 132,
+    "title": "Side-view mirror of a car",
+    "english": "Side-view mirror of a car",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": "કારની બાજુનું દ્રશ્ય જોવા માટેનો અરીસો "
+  },
+  [
+  {
+    "index": 133,
+    "title": "Distance-Time Graph Introduction Hook",
+    "english": "Imagine you're watching a race—but instead of cheering from the sidelines, you're tracking every move on paper.\nCan a simple line reveal how fast someone ran or when they stopped to catch their breath?",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 134,
+    "title": "Introduction OST",
+    "english": "* Graphs help us show data in a simple visual form. A distance-time graph is a pictorial representation of motion of an object.\n\n* It shows distance covered by an object with respect to time.\n\n* Time is shown on the x-axis and distance on the y-axis, starting from the origin (O).\n\n* We choose a suitable scale so that all values fit neatly on the graph.\n\n* Each pair of distance and time values is plotted as a point, and the points are joined to show the object’s motion.\n\n* The steepness (slope) of the graph tells us the speed of the object.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 135,
+    "title": "Label X-Axis",
+    "english": "A horizontal line on the graph that represents time, usually measured in seconds, minutes, or hours.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 136,
+    "title": "Label Y-Axis",
+    "english": "A vertical line on the graph that shows the distance covered by an object, usually measured in metres or kilometres.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 137,
+    "title": "Label Origin",
+    "english": "The point where the x-axis and y-axis meet; it represents the starting position at time zero and distance zero.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 138,
+    "title": "Activity OST1",
+    "english": "From points A to B, the car is moving forward with a constant speed. The graph is a straight line with a slope.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 139,
+    "title": "Activity OST2",
+    "english": "From points B to C, the car is at rest. The graph is a straight line parallel to the x-axis.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 140,
+    "title": "Activity OST3",
+    "english": "From points C to D, the car is moving forward; however, the speed is not constant. The graph shows a curved line.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 141,
+    "title": "Quiz Q1",
+    "english": "The graph shows the motion of a car. The straight line suggests that _____",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 142,
+    "title": "Quiz Q1 Option A",
+    "english": "The car is not moving at all",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 143,
+    "title": "Quiz Q1 Option B",
+    "english": "The car is moving with a changing speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 144,
+    "title": "Quiz Q1 Option C",
+    "english": "The car is moving with constant speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 145,
+    "title": "Quiz Q1 Correct Feedback",
+    "english": "Correct! A straight line on a distance-time graph indicates uniform motion, meaning the object is moving with constant speed.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 146,
+    "title": "Quiz Q1 Incorrect Feedback",
+    "english": "Incorrect! A straight line means constant speed. If the speed was changing or the object was at rest, the graph would not be a straight line.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 147,
+    "title": "Quiz Q2",
+    "english": "The graph shows the motion of a car. The straight line parallel to x-axis suggests that _____",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 148,
+    "title": "Quiz Q2 Option A",
+    "english": "The car is not moving at all",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 149,
+    "title": "Quiz Q2 Option B",
+    "english": "The car is moving with a changing speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 150,
+    "title": "Quiz Q2 Option C",
+    "english": "The car is moving with constant speed",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 151,
+    "title": "Quiz Q2 Correct Feedback",
+    "english": "Correct! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 152,
+    "title": "Quiz Q2 Incorrect Feedback",
+    "english": "Incorrect! In the graph, a straight line parallel to the x-axis suggests that the car is not moving at all, as the distance travelled remains the same.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  },
+  {
+    "index": 153,
+    "title": "Summary OST",
+    "english": "* A distance-time graph helps us understand how far something has moved over time.\n\n* Time is shown on the x-axis, and distance is on the y-axis.\n\n* A straight-line graph with a positive slope indicates that the object is moving at a constant speed.\n\n* If the line is curved or uneven, the speed is changing.\n\n* A straight line parallel to the x-axis indicates the object is at rest.\n\n* Choosing the right scale on the graph is like selecting the right zoom level on a map—it helps us see the journey clearly without confusion.",
+    "hindi": "",
+    "marathi": "",
+    "telugu": "",
+    "gujarati": ""
+  }
+]
+  ]
+}
