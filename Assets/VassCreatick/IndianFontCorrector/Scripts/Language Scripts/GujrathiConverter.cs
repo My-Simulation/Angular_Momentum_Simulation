@@ -30,6 +30,7 @@ public class GujrathiConverter : Converter
          { "ર્બો", "\uE6F7\uE877" },
          { "કિ", "\uE706\uE6E1" },
          { "હ્નિ", "\uE941\uE85B" },
+          { "જા", "\uE886" },
         
     };
 

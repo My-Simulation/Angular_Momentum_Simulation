@@ -70,6 +70,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
         AllButtons.Add(SummaryButton);
      
         Mute();
+        initialRotation = rotatingRig.rotation;
+        currentAngle = 0f;
     }
     public GameObject summaryPanel  ;
     public GameObject headPanel;
@@ -159,6 +161,29 @@ public class Menu_AMD : MonoBehaviour, IMenu
     }
     public GameObject DragAndDropPanel;
     public GameObject HeaderObservation;
+
+      public Scrollbar scrollbar;          // Reference to the Scrollbar component
+    public ScrollRect scrollRect;        // Reference to the ScrollRect component
+    public GameObject textTabPanel;      // Reference to the tab/panel containing the ScrollView
+
+    private bool wasPreviouslyActive = false;
+    void ResetScrollView()
+    {
+        if (scrollRect != null)
+        {
+            // Set scrollbar value to 1 (top for vertical scrollbar)
+            if (scrollbar != null)
+            {
+                scrollbar.value = 1f;
+            }
+
+            // Force the content to the top by setting normalized position
+            scrollRect.normalizedPosition = new Vector2(0, 1); // Top for vertical ScrollView
+
+            // Ensure the layout is updated
+            Canvas.ForceUpdateCanvases();
+        }
+    }
     //public GameObject calculationPanel;
     //public GameObject voltagePanel;
         
@@ -202,7 +227,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
     }
     public void OnClick_Activity1Button()
     {
-        Activity1 = FindObjectOfType<Activity_PotentialEnergy>();
+        Activity1 = FindObjectOfType<Activity_AngularMomentum>();
         OnClick_MenuButton();
         ResetOthers(Activity1Button);
          isInteractable = false;
@@ -241,7 +266,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
                         MainModel_Charge.SetActive(true);
         IntroductionButton.GetComponent<Image>().sprite = ButtonSprites[1];
         IntroductionPanel.SetActive(true);
-        AudioManager_AMD.instance.Play(1);
+        AudioManager_AMD.instance.Play(7);
         TipsManager.instance.ResetBool();
         Ykt_CameraMovement.Instance.ResetToDefault();
         //activity_Ohm = FindObjectOfType<Activity_OhmsLaw>();
@@ -262,7 +287,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
         IntroductionButton.GetComponent<Image>().sprite = ButtonSprites[0];
         UnBoldMe(IntroductionButton);
         OnClick_HeadPanel("Click on the bottom left corner of your screen for more");
-        AudioManager_AMD.instance.Play(24);
+        AudioManager_AMD.instance.Play(8);
         ResetAllButtonsVisual();
     }
     public GameObject LabelsHolder;
@@ -314,6 +339,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
     }
 
     public List<Question> QuizQuestions;
+  //  public List<Question> HookQuestion_1;
     public GameObject QuizPanel;
     public void OnClick_QuizButton()
     {
@@ -326,7 +352,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
         QuizButton.GetComponent<Image>().sprite = ButtonSprites[1];
         QuizPanel.SetActive(true);
         QuizPanel.GetComponent<QuizManager_AMD>().Initialize(QuizQuestions, null);
-        AudioManager_AMD.instance.Play(14);
+        AudioManager_AMD.instance.Play(9);
         BoldMe(QuizButton);
         TipsManager.instance.ResetBool();
         //activity_AMD = FindObjectOfType<Activity_AMD>();
@@ -371,9 +397,9 @@ public class Menu_AMD : MonoBehaviour, IMenu
           //  UnBoldMe(FindFirstObjectByType<Activity_AMD>().ObservationButton.GetComponent<Button>());
          //   FindFirstObjectByType<Activity_AMD>().ObservationButton.GetComponent<Image>().sprite = ButtonSprites[0];
         }
-       // AudioManager_AMD.instance.Play(13);
+        AudioManager_AMD.instance.Play(10);
 
-      cr1 =  StartCoroutine(PlayAudioSequence());
+     // cr1 =  StartCoroutine(PlayAudioSequence());
         Ykt_CameraMovement.Instance.ResetToDefault();
         Ykt_CameraMovement.Instance.isUIClicked = false;
         Ykt_CameraMovement.Instance.isfreezeCamera = false;
@@ -391,10 +417,10 @@ public class Menu_AMD : MonoBehaviour, IMenu
     private IEnumerator PlayAudioSequence()
     {
         // Play audio with index 2
-        AudioManager_AMD.instance.Play(22);
+        AudioManager_AMD.instance.Play(10);
 
         // Get the AudioSource for the audio at index 2
-        AudioManager_AMD.Sound sound = AudioManager_AMD.instance.sounds[22];
+        AudioManager_AMD.Sound sound = AudioManager_AMD.instance.sounds[10];
         if (sound == null || sound.source == null)
         {
             Debug.LogWarning("Audio at index 2 not found or has no AudioSource!");
@@ -409,7 +435,7 @@ public class Menu_AMD : MonoBehaviour, IMenu
 
         // After audio 2 finishes, set and play audio with index 10
         // AudioManager.instance.audioIndex = 10;
-        AudioManager_AMD.instance.Play(13);
+        AudioManager_AMD.instance.Play(11);
     }
       private IEnumerator PlayAudioSequence1()
     {
@@ -436,13 +462,13 @@ public class Menu_AMD : MonoBehaviour, IMenu
         instructionPanelHook.SetActive(true);
 
     }
-     private IEnumerator PlayAudioSequence2()
+     private IEnumerator PlayAudioSequence2(int index ,int index1 , string str)
     {
         // Play audio with index 2
-        AudioManager_AMD.instance.Play(16);
+        AudioManager_AMD.instance.Play(index);
 
         // Get the AudioSource for the audio at index 2``
-        AudioManager_AMD.Sound sound = AudioManager_AMD.instance.sounds[16];
+        AudioManager_AMD.Sound sound = AudioManager_AMD.instance.sounds[index];
         if (sound == null || sound.source == null)
         {
             Debug.LogWarning("Audio at index 2 not found or has no AudioSource!");
@@ -457,8 +483,8 @@ public class Menu_AMD : MonoBehaviour, IMenu
 
         // After audio 2 finishes, set and play audio with index 10
         // AudioManager.instance.audioIndex = 10;
-        AudioManager_AMD.instance.Play(23);
-        instructionPanelHook.SetActive(true);
+        AudioManager_AMD.instance.Play(index1);
+        OnClick_HeadPanel(str);
 
     }
     public GameObject instructionPanelHook;
@@ -580,62 +606,120 @@ public class Menu_AMD : MonoBehaviour, IMenu
 
     #region Audio
     public Button NextClickButtonOnHook;
+    public Button NextClickButtonOnHook1;
     private Coroutine myCoroutine;
     public void WelcomeAudio()
     {
         NextClickButtonOnHook.gameObject.SetActive(false);
-        myCoroutine =StartCoroutine(PlayWelcomeHook());
-    }
+        StartCoroutine(PlayQuiz());
 
+      //  myCoroutine =StartCoroutine(PlayWelcomeHook());
+    }
+IEnumerator OnNext1()
+    {
+        yield return new WaitForSeconds(3.5f);
+        NextClickButtonOnHook1.gameObject.SetActive(true);
+        NextClickButtonOnHook1.interactable = true;
+    }
+    public Animator Hookanim;
     public List<Question> HookQuestion_1;
     public GameObject DescriptionBox;
     public GameObject DescriptionBox_2;
     public TMP_Text DescriptionText;
     public TMP_Text DescriptionText_2;
 
+    public int QuizCount = 0;
+     IEnumerator PlayQuiz()
+    {
+        //Let do the hook activity here.
+        yield return new WaitForSeconds(1);
+        QuizPanel.SetActive(true);
+
+        QuizPanel.GetComponent<QuizManager_AMD>().Initialize(HookQuestion_1, HookQuiz_1_Completed);
+        yield return new WaitForSeconds(1);
+        OnClick_HeadPanel("Select the correct option and click submit.");
+      //   AudioManager_AMD.instance.Play(0);
+    }
+    void HookQuiz_1_Completed()
+    {
+        headPanel.SetActive(false);
+        QuizCount = 1;
+        DescriptionBox_2.SetActive(true);
+        DescriptionText_2.text = "Angular momentum depends on the moment of inertia and angular velocity of a rotating body.";
+       StartCoroutine( PlayAudioSequence2(1,2, "Click Next to learn more"));
+       StartCoroutine(OnNext1());
+        
+    }
+
     int count = 0;
 
     public bool isHookActivity = true;
+    public GameObject MainHeader;
     bool isClickaudio = false;
     public void HookActivity()
     {
-        myCoroutine = StartCoroutine(PlayWelcomeAudio());
-    }
+        NextClickButtonOnHook1.gameObject.SetActive(true);
+        if(count == 0){
+        StopAllCoroutines();
+        headPanel.SetActive(false);
+        Hookanim.Play(hookAnimStateName, 0, 0f);
+    Hookanim.Update(0f);
+    Hookanim.enabled = true;
 
+       isReturningToInitial = false;
+       isRotating = true;
+        isArmAnimRamping = true; 
+        NextClickButtonOnHook1.gameObject.SetActive(false);
+        count = 1;
+        myCoroutine = StartCoroutine(PlayWelcomeAudio());}
+        else if(count == 1){
+       EnableMenuButton();
+       
+        }
+    }
+ public void HookActivity1()
+    {
+        StopAllCoroutines();
+        headPanel.SetActive(false);
+         if (Hookanim != null)
+    {
+       // Hookanim.Play(hookAnimStateName, 0, 0f);
+       // Hookanim.Update(0f);
+        Hookanim.enabled = false;
+    }
+    isArmAnimRamping = false; 
+          DescriptionBox_2.SetActive(true);
+      float remainder = currentAngle % 360f;
+
+    if (remainder < 0.001f || remainder > 359.999f)
+    {
+        currentAngle = Mathf.Round(currentAngle / 360f) * 360f;
+        ApplyRotation();
+        isRotating = false;
+        isReturningToInitial = false;
+    }
+    else
+    {
+        // Same direction mein aage badhte hue agle 360 multiple tak jaana hai
+        returnTargetAngle = Mathf.Ceil(currentAngle / 360f) * 360f;
+        isReturningToInitial = true;
+    }
+        DescriptionText_2.text = "When a person pulls their arms inward, their moment of inertia decreases, causing them to spin faster to conserve angular momentum.";
+       StartCoroutine( PlayAudioSequence2(5,2, "Click Next to learn more"));
+
+       StartCoroutine(OnNext1());
+       Ykt_CameraMovement.Instance.ResetToDefault();
+       
+    }
     IEnumerator PlayWelcomeAudio()
     {
-        //Let do the hook activity here.
+        
         yield return new WaitForSeconds(0.5f);
         DescriptionBox.SetActive(true);
-        //DescriptionBox.GetComponent<ContentSizeFitter>().enabled = false;
-        //StartCoroutine(WaitAndRun(() =>
-        //{
-        //    DescriptionBox.GetComponent<ContentSizeFitter>().enabled = true;
-        //}, Time.deltaTime));
-
-        //yield return new WaitForSeconds(1);
-        AudioManager_AMD.instance.Play(15);//V01 should be played
-      //  float len = AudioManager_AMD.instance.sounds[AudioManager_AMD.instance.lastPlayedAudio].clip.length;
-       // float len2 = AudioManager_AMD.instance.sounds[9].clip.length;
-        if (isTesting && Application.platform == RuntimePlatform.OSXEditor)
-        {
-            Debug.Log("Yat --HooK--4");
-
-            //EnableMenuButton();
-        }
-        else
-        {
-            // StartCoroutine(WaitAndRun(() =>
-            // {
-            //     //AudioManager_AMD.instance.Play(9);//V01 should be played
-            //     Debug.Log("Yat --HooK--3");
-            //     StartCoroutine(WaitAndRun( () =>
-            //     {
-            //         NextClickButtonOnHook.interactable = true;
-            //         STATIC.ShowHeaderMessage("Click next to find out.");
-            //     }, len2));
-            // }, len));
-        }
+       
+        StartCoroutine( PlayAudioSequence2(3 ,4, "Click Next"));
+        StartCoroutine(OnNext());
+        
     }
     IEnumerator OnNext()
     {
@@ -643,64 +727,17 @@ public class Menu_AMD : MonoBehaviour, IMenu
         NextClickButtonOnHook.gameObject.SetActive(true);
         NextClickButtonOnHook.interactable = true;
     }
-    public GameObject Stright1;
-    public GameObject Stright1Box;
-    public GameObject cross;
-     public GameObject cross1Box;
-     public Animator HookAnim;
-    IEnumerator PlayWelcomeHook()
-    {
-
-        DescriptionBox.SetActive(true);
-        yield return new WaitForSeconds(1f);
-        StartCoroutine(NextButtonOn1());
-       StartCoroutine(PlayAudioSequence1());
-         
-        
-
-        //if (isClickaudio)
-        //    yield break;
-    }
-    public IEnumerator NextButtonOn1(){
-        yield return new WaitForSeconds(2f);
-         NextClickButtonOnHook.gameObject.SetActive(true);
-         Debug.Log("Yat --HooK--1");
-    }
-    public bool isTesting;
-    public Animator HookAnimator;
-    public void PlayHookAnimation()
-    {
-        StopAllCoroutines();
-         instructionPanelHook.SetActive(false);
-
-       // isHookActivity = false;
-       // STATIC.FindObjectByName("HeaderPopup").SetActive(false);
-       // HookAnimator.enabled = true;
-      // HookObservationBox.SetActive(true);
-
-      Stright1.SetActive(false);
-       Stright1Box.SetActive(false);
-       cross.SetActive(true);
-       cross1Box.SetActive(true);
-         HookAnim.Play("Hook2");
-       HookObservationBox.SetActive(true);
-       StartCoroutine(PlayAudioSequence2());
-       
-    }
-    public GameObject HookObservationBox;
-    public TMP_Text HookObservationText;
-    public void ShowObservation()
-    {
-        HookObservationBox.SetActive(true);
-        HookObservationText.text = "Objects float when the buoyant force is equal to or greater than their weight.";
-    }
+    
     public GameObject MainModel;
     public GameObject HookModel;
     public void EnableMenuButton()
     {
+         StopAllCoroutines();
+        headPanel.SetActive(false);
+        MainHeader.SetActive(true);
         HookModel.SetActive(false);
         MainModel.SetActive(true);
-        STATIC.ShowHeaderMessage("Click on the bottom left corner of your screen");
+       AudioManager_AMD.instance.Play(6);
         MenuButton.interactable = true;
         Ykt_CameraMovement.Instance.ResetToDefault();
 
@@ -723,13 +760,13 @@ public class Menu_AMD : MonoBehaviour, IMenu
         {
             if (isHookActivity)
             {
-                StopCoroutine(myCoroutine);
+               // StopCoroutine(myCoroutine);
                // WelcomeAudio();
             }
             _audioButton.GetComponent<Image>().sprite = AudioSprites[0];
             AudioManager_AMD.instance.Unmute();
             //if(AudioManager_AMD.instance.lastPlayedAudio>=0 && !isHookActivity)
-                AudioManager_AMD.instance.Play(AudioManager_AMD.instance.lastPlayedAudio);
+                AudioManager_AMD.instance.Play(AudioManager_AMD.instance.audioIndex);
             _audioSlider.interactable = true;
             isMute = false;
           //  _audioButton.GetComponent<Hover>().enabled = true;
@@ -915,7 +952,82 @@ public class Menu_AMD : MonoBehaviour, IMenu
                 .GetComponent<TMP_Text>().font = normalFont;
         }
     }
+public Transform rotatingRig;
+public float rotationSpeed = 30f; // degrees per second
 
+private bool isRotating = false;
+private bool isReturningToInitial = false;
+private float currentAngle = 0f;   // total degrees rotated (world Y axis) since start
+private float returnTargetAngle = 0f;
+public string hookAnimStateName = "ArmInward";   // apni actual state ka naam daal dena
+private bool isArmAnimRamping = false;
+
+private Quaternion initialRotation;
+
+private void Update()
+{
+
+    if (textTabPanel.activeInHierarchy)
+        {
+            // If it was previously inactive, reset the ScrollView
+            if (!wasPreviouslyActive)
+            {
+                ResetScrollView();
+            }
+            wasPreviouslyActive = true;
+        }
+        else
+        {
+            wasPreviouslyActive = false;
+        }
+    if (isReturningToInitial)
+    {
+        float step = rotationSpeed * Time.deltaTime;
+        currentAngle = Mathf.Min(currentAngle + step, returnTargetAngle);
+
+        ApplyRotation();
+
+        if (currentAngle >= returnTargetAngle - 0.001f)
+        {
+            currentAngle = returnTargetAngle;
+            ApplyRotation();
+
+            isReturningToInitial = false;
+            isRotating = false;
+        }
+
+        return;
+    }
+
+    if (!isRotating) return;
+
+    float speed = rotationSpeed;
+
+if (isArmAnimRamping && Hookanim != null && Hookanim.enabled)
+{
+    AnimatorStateInfo info = Hookanim.GetCurrentAnimatorStateInfo(0);
+    float progress = Mathf.Clamp01(info.normalizedTime);   // 0 = just started, 1 = animation finished
+
+    if (progress < 1f)
+    {
+        // Arm is still moving inward -> rotation speed ramps up with it
+        speed = rotationSpeed * progress;
+    }
+    else
+    {
+        // Arm animation reached its end (fully in / "fixed") -> speed is now stable
+        isArmAnimRamping = false;
+    }
+}
+
+currentAngle += speed * Time.deltaTime;
+ApplyRotation();
+}
+private void ApplyRotation()
+{
+    // Same world axis (Vector3.up) ke around initialRotation se currentAngle jitna ghumao
+    rotatingRig.rotation = Quaternion.AngleAxis(currentAngle, Vector3.up) * initialRotation;
+}
 
 
     public void OnLanguageChanged()
