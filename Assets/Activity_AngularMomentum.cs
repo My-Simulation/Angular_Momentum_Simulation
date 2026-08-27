@@ -30,9 +30,10 @@ public class Activity_AngularMomentum : MonoBehaviour, IActivity
     public Button calculationOkButton;     // appears once user has moved arm slider at least once
     #endregion
 
-    #region World Labels (above the 3D man - PURE on/off, no text is ever set on these)
-    [Header("World Labels (simple on/off only, no text updates)")]
+    #region World Labels (above the 3D man)
+    [Header("World Labels")]
     public GameObject labelR;
+    public TMP_Text labelRText;
     public GameObject labelOmega1;   // visible from Play click until the 2nd arm-length change
     public GameObject labelOmega2;   // takes over from the 2nd arm-length change onwards
     public GameObject labelL1;
@@ -120,9 +121,11 @@ public class Activity_AngularMomentum : MonoBehaviour, IActivity
     #endregion
 
     #region Curves (drive visuals from actual slider values)
-    [Header("Mass -> Model Scale")]
+    [Header("Mass -> Model Scale & Position")]
     public AnimationCurve massToScaleCurve = AnimationCurve.Linear(50f, 1.1f, 80f, 1.3f);
     public Transform manModelTransform;
+    [Header("Man Model - Y Position Per Mass (index 0=50kg (0.114), 1=65kg (0), 2=80kg (-0.053))")]
+    public float[] manModelPosYByMass = { 0.114f, 0f, -0.053f };
 
     // Arm Length -> Arm Animation (normalized 0-1)
     // Exact keyframes based on the Take01 clip (Samples = 24, last key at frame 96):
@@ -207,13 +210,6 @@ public class Activity_AngularMomentum : MonoBehaviour, IActivity
 
     private int armChangeCountDuringDemo = 0;
     #endregion
-    [Header("Stool - Position Per Mass (index 0=50kg, 1=65kg, 2=80kg)")]
-public Transform stoolTransform;
-public Vector3[] stoolPositionByMass = new Vector3[3];
-
-[Header("Base - Position Per Mass (index 0=50kg, 1=65kg, 2=80kg)")]
-public Transform baseTransform;
-public Vector3[] basePositionByMass = new Vector3[3];
     [Header("AngleConfig")]
     public YatOrbitAngleConfig labelConfig;
     public Transform targetObject;   // fallback if a per-mass target below is left empty
@@ -315,7 +311,6 @@ public Vector3[] basePositionByMass = new Vector3[3];
         UpdateArmVisuals();
         UpdateAngularVelocityVisuals();
         UpdatePointAPosition();
-        UpdateStoolAndBasePosition();
 
         // Freeze the arm animator so it never auto-plays; we scrub it manually.
         if (armAnimator) armAnimator.speed = 0f;
@@ -330,6 +325,9 @@ public Vector3[] basePositionByMass = new Vector3[3];
         //     rotateAnimator.Play(rotateAnimatorStateName, 0, 0f);
         //     rotateAnimator.Update(0f);
         // }
+
+        EnsureLabelRText();
+        if (labelRText != null) labelRText.text = "r<sub>1</sub>";
 
         Ykt_CameraMovement.Instance.ResetToDefault();
         ShowWorldLabels(false, false, false, false, false);
@@ -347,7 +345,6 @@ public Vector3[] basePositionByMass = new Vector3[3];
         UpdateMassVisuals();
         UpdatePositionedLabels();   // mass changed -> re-scale the R/RedLine/L1L2/W1W2 positions too
         UpdatePointAPosition();     // mass changed -> Point A jumps to its position for this specific mass
-        UpdateStoolAndBasePosition();
         CheckAllSlidersAdjusted();
 
         if (currentStep == ActivityStep.AdjustArmDemo)
@@ -374,6 +371,9 @@ public Vector3[] basePositionByMass = new Vector3[3];
             currentAngularVelocity = initialAngularMomentum / (currentMass * currentArmLength * currentArmLength);
 
             RecalculateAndDisplayMomentum();
+
+            EnsureLabelRText();
+            if (labelRText != null) labelRText.text = "r<sub>2</sub>";
 
             // From the 2nd arm-length change onward, swap the omega indicator.
             if (armChangeCountDuringDemo >= 2)
@@ -424,6 +424,13 @@ public Vector3[] basePositionByMass = new Vector3[3];
         {
             float scale = massToScaleCurve.Evaluate(currentMass);
             manModelTransform.localScale = Vector3.one * scale;
+
+            Vector3 pos = manModelTransform.localPosition;
+            if (manModelPosYByMass != null && manModelPosYByMass.Length > currentMassIndex)
+            {
+                pos.y = manModelPosYByMass[currentMassIndex];
+            }
+            manModelTransform.localPosition = pos;
         }
     }
 
@@ -546,20 +553,6 @@ public Vector3[] basePositionByMass = new Vector3[3];
 
         radiusLinePointA.localPosition = pointAPositionByMass[currentMassIndex];
     }
-    // Same pattern as Point A - stool and base each get a direct, manually-tested
-// position per mass (only 3 discrete masses, so no curve interpolation needed).
-private void UpdateStoolAndBasePosition()
-{
-    if (stoolTransform != null && stoolPositionByMass != null && stoolPositionByMass.Length > currentMassIndex)
-    {
-        stoolTransform.localPosition = stoolPositionByMass[currentMassIndex];
-    }
-
-    if (baseTransform != null && basePositionByMass != null && basePositionByMass.Length > currentMassIndex)
-    {
-        baseTransform.localPosition = basePositionByMass[currentMassIndex];
-    }
-}
 
     private void UpdateAngularVelocityVisuals()
     {
@@ -646,6 +639,9 @@ private void UpdateStoolAndBasePosition()
         calculationPanel.SetActive(true);
         RecalculateAndDisplayMomentum();
 
+        EnsureLabelRText();
+        if (labelRText != null) labelRText.text = "r<sub>2</sub>";
+
         ShowInstruction(3);
         PlayVO(4);
         currentStep = ActivityStep.AdjustArmDemo;
@@ -669,7 +665,14 @@ private void UpdateStoolAndBasePosition()
             $"L<sub>2</sub> = {finalMomentum:F1} kg m<sup>2</sup> s<sup>-1</sup>";
     }
 
-    // Pure on/off toggler - no text is ever assigned to any of these labels.
+    private void EnsureLabelRText()
+    {
+        if (labelRText == null && labelR != null)
+        {
+            labelRText = labelR.GetComponentInChildren<TMP_Text>();
+        }
+    }
+
     private void ShowWorldLabels(bool r, bool omega1, bool omega2, bool l1, bool l2)
     {
         if (labelR) labelR.SetActive(r);

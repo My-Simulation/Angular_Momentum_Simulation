@@ -497,7 +497,7 @@
         "hindi": "समान रहेगा",
         "marathi": "",
         "telugu": "",
-        "gujarati": "સમાન રહે છે",
+        "gujarati": "સમાન રહે છે.",
         "odia": ""
     },
     {
@@ -654,7 +654,7 @@
         "index": 66,
         "title": "Itext1",
         "english": "Click on the bottom left corner of your screen for more",
-        "hindi": "अधिक जानकारी के लिए अपनी स्क्रीन के निचले बाएँ कोने पर क्लिक करें।",
+        "hindi": "अधिक जानने के लिए अपनी स्क्रीन के निचले बाएँ कोने पर क्लिक करें।",
         "marathi": "",
         "telugu": "",
         "gujarati": "વધુ માહિતી માટે તમારી સ્ક્રીનની નીચેના ડાબા ખૂણે ક્લિક કરો.",
@@ -674,7 +674,7 @@
         "index": 68,
         "title": "Summary",
         "english": "●<indent=2em>Angular momentum remains constant if no external torque acts on a system.</indent><br>●<indent=2em>Angular momentum depends on the moment of inertia (I) and angular velocity (ω).</indent><br>●<indent=2em>When the man stretches his arms outward, the moment of inertia increases and the angular velocity decreases.</indent><br>●<indent=2em>When the man pulls his arms inward, the moment of inertia decreases and the angular velocity increases.</indent><br>●<indent=2em>Even though the angular velocity changes, the total angular momentum remains conserved because the external torque is zero.</indent><br>●<indent=2em>For example, a planet moves faster near the Sun and slower farther away.</indent>",
-        "hindi": "●<indent=2em>यदि निकाय पर कोई बाह्य बल-आघूर्ण कार्य न करे, तो कोणीय संवेग नियत रहता है।</indent><br>●<indent=2em>कोणीय संवेग, जड़त्व आघूर्ण (I) तथा कोणीय वेग (ω) पर निर्भर करता है।</indent><br>●<indent=2em>जब व्यक्ति अपनी भुजाओं को बाहर की ओर फैलाता है, तो जड़त्व आघूर्ण बढ़ जाता है और कोणीय वेग घट जाता है।</indent><br>●<indent=2em>जब व्यक्ति अपनी भुजाओं को भीतर की ओर खींचता है, तो जड़त्व आघूर्ण घट जाता है और कोणीय वेग बढ़ जाता है।</indent><br>●<indent=2em>यद्यपि कोणीय वेग में परिवर्तन होता है, फिर भी कुल कोणीय संवेग संरक्षित रहता है क्योंकि बाह्य बल-आघूर्ण शून्य है।</indent><br>●<indent=2em>उदाहरण के लिए, कोई ग्रह सूर्य के निकट होने पर अधिक तेजी से गति करता है और दूर होने पर धीमी गति करता है।</indent>",
+        "hindi": "●<indent=2em>यदि किसी निकाय पर कोई बाह्य बल-आघूर्ण कार्य नहीं करता, तो उसका कोणीय संवेग संरक्षित रहता है।</indent><br>●<indent=2em>कोणीय संवेग, जड़त्व आघूर्ण (I) तथा कोणीय वेग (ω) पर निर्भर करता है।</indent><br>●<indent=2em>जब व्यक्ति अपनी भुजाओं को बाहर की ओर फैलाता है, तो जड़त्व आघूर्ण बढ़ जाता है और कोणीय वेग घट जाता है।</indent><br>●<indent=2em>जब व्यक्ति अपनी भुजाओं को भीतर की ओर खींचता है, तो जड़त्व आघूर्ण घट जाता है और कोणीय वेग बढ़ जाता है।</indent><br>●<indent=2em>यद्यपि कोणीय वेग में परिवर्तन होता है, फिर भी कुल कोणीय संवेग संरक्षित रहता है क्योंकि बाह्य बल-आघूर्ण शून्य है।</indent><br>●<indent=2em>उदाहरण के लिए, कोई ग्रह सूर्य के निकट होने पर अधिक तेजी से गति करता है और दूर होने पर धीमी गति करता है।</indent>",
         "marathi": "",
         "telugu": "",
         "gujarati": "●<indent=2em>જો તંત્ર પર કોઈ બાહ્ય ટોર્ક ન લાગે, તો કોણીય વેગમાન અચળ રહે છે.</indent><br>●<indent=2em>કોણીય વેગમાન એ જડત્વની ચાકમાત્રા (I) અને કોણીય વેગ (ω) પર આધાર રાખે છે.</indent><br>●<indent=2em>જ્યારે વ્યક્તિ પોતાના હાથ બહારની તરફ ફેલાવે છે, ત્યારે જડત્વની ચાકમાત્રા વધે છે અને કોણીય વેગ ઘટે છે.</indent><br>●<indent=2em>જ્યારે વ્યક્તિ પોતાના હાથ અંદરની તરફ ખેંચે છે, ત્યારે જડત્વની ચાકમાત્રા ઘટે છે અને કોણીય વેગ વધે છે.</indent><br>●<indent=2em>જો કે કોણીય વેગ બદલાય છે, તેમ છતાં કુલ કોણીય વેગમાન સંર િક્ષત રહે છે કારણ કે બાહ્ય ટોર્ક શૂન્ય છે.</indent><br>●<indent=2em>ઉદાહરણ તરીકે, કોઈ ગ્રહ સૂર્યની નજીક હોય ત્યારે વધુ ઝડપથી અને દૂર હોય ત્યારે ધીમેથી ગતિ કરે છે.</indent>",

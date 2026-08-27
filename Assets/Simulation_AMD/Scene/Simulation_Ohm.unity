@@ -76871,7 +76871,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2071354851
 Transform:
   m_ObjectHideFlags: 0
@@ -76914,6 +76914,7 @@ MonoBehaviour:
   finalMomentumText: {fileID: 1623803143}
   calculationOkButton: {fileID: 329231771}
   labelR: {fileID: 538141910}
+  labelRText: {fileID: 1957373645}
   labelOmega1: {fileID: 251193600}
   labelOmega2: {fileID: 386951159}
   labelL1: {fileID: 1078368259}
@@ -77971,16 +77972,10 @@ MonoBehaviour:
   playButton: {fileID: 1893092088}
   pauseButton: {fileID: 1538260370}
   resetButton: {fileID: 1664063028}
-  stoolTransform: {fileID: 1723758462}
-  stoolPositionByMass:
-  - {x: -0.77, y: -4.29, z: 9.291}
-  - {x: -0.77, y: -4.13, z: 9.35}
-  - {x: -0.77, y: -4.014, z: 9.316}
-  baseTransform: {fileID: 338032998395553305}
-  basePositionByMass:
-  - {x: 0, y: -0.115, z: -0.034}
-  - {x: 0, y: 0, z: 0}
-  - {x: 0, y: 0.057, z: -0.013}
+  manModelPosYByMass:
+  - 0.114
+  - 0
+  - -0.053
   labelConfig: {fileID: 11400000, guid: 8d0111149ff8262409204f89dbf2b502, type: 2}
   targetObject: {fileID: 746769433}
   targetObjectsByMass:
@@ -84598,7 +84593,7 @@ RectTransform:
   m_Father: {fileID: 3141142908995884371}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
@@ -93008,7 +93003,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4357612874676121723
 RectTransform:
   m_ObjectHideFlags: 0
